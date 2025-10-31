@@ -49,6 +49,16 @@ public class ProcContext {
         return this;
     }
 
+    public ProcContext workingDir(File workingDir) {
+        this.workingDir = workingDir;
+        return this;
+    }
+
+    public ProcContext workingDir(String workingDirPath) {
+        this.workingDir = new File(workingDirPath);
+        return this;
+    }
+
     public ProcContext reader(StreamReader<?> reader) {
         this.reader = reader;
         return this;
